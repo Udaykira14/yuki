@@ -1,11 +1,23 @@
-    /* RESET */
-    * { margin: 0; padding: 0; box-sizing: border-box; }
+/* RESET */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body {
+  height: 100%;
+}
 
+/* Layout container */
 body {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
   font-family: 'Poppins', sans-serif;
   background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
   color: #f5f5f5;
   font-size: 1rem;
+}
+main {
+  flex: 1; /* fills the remaining space */
+  overflow-y: auto; /* scrolls if content overflows */
+  padding: 20px;
 }
 
 .skill {
@@ -30,8 +42,8 @@ body {
 
     /* Header */
     header {
-      position: fixed;
-      top: 0;
+      /* position: fixed;
+      top: 0; */
       width: 100%;
       height: 10vh;
       background: #2c170a;
@@ -73,29 +85,6 @@ body {
       color: #ffe100;
       font-weight: bold;
       box-shadow: 0 0 4px rgba(0,0,0,0.6);
-    }
-    
-    /* Energy Bar */
-    .energy-container {
-      display: flex;
-      gap: 6px;
-      margin: 0 12px;
-    }
-    
-    .energy-bar {
-      width: 120px;
-      height: 12px;
-      background: #dec396;
-      border: 2px solid #edebeb;
-      border-radius: 6px;
-      overflow: hidden;
-      position: relative;
-    }
-    
-    .energy-fill {
-      height: 100%;
-      width: 70%; /* change to your value */
-      background: linear-gradient(90deg, #5befff, #0008ff);
     }
     
     /* Right Side (Coins, Gems, Plus Button) */
@@ -423,7 +412,6 @@ body {
       display: flex;
       flex-wrap: wrap;
       flex: 1;
-      margin-top: 60px;
       padding: 26px 6vw 0 90px; /* Space for header and menu */
       min-height: calc(100vh - 120px); /* header + footer */
     }
@@ -467,14 +455,6 @@ body {
       align-items: center;
       border-top: 4px solid #5c3a1d;
       margin-top: 1rem;
-    }
-    /* Responsive */
-    @media (max-width: 560px) {
-      .ninja-scroll.open, .ninja-scroll.open .scroll-parchment { width: 98vw; }
-      .content { padding: 26px 3vw 0 72px; }
-    }
-    @media (max-width: 480px) {
-      .content { padding-left: 12px; }
     }
 
 /* Home page content */
@@ -677,4 +657,9 @@ span{ color: #ffb703; }
     .tool-node:hover {
       background: #ffe0b2;
       transform: scale(1.1);
+    }
+        /* Responsive */
+    @media (max-width: 560px) {
+      .ninja-scroll.open, .ninja-scroll.open .scroll-parchment { width: 98vw; }
+      .content { padding: 26px 3vw 0 72px; }
     }
