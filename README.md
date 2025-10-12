@@ -1,5 +1,6 @@
 # yuki
 Shadow Fight 2 Themed Portfolio ⚔️
+click to view [portfolio](https://udaykira14.github.io/yuki/ninja.html)
 
 A unique, game-inspired portfolio designed with the aesthetics of Shadow Fight 2.
 This portfolio blends martial arts–themed visuals, smooth transitions, and dark-action styling with a professional showcase of projects, skills, and experience.
